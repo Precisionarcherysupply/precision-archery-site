@@ -1,0 +1,1 @@
+Place the image files from pas_assets_web_part1.zip and pas_assets_web_part2.zip in this folder.
